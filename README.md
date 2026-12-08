@@ -6,6 +6,8 @@ RyzenProf is a lightweight profile manager for [RyzenAdj](https://github.com/Fly
 
 Switch between custom power profiles with a single click, keyboard shortcuts, status bars or application launchers.
 
+This project was created using the Sonnet 5.5 AI model.
+
 - **Lightweight:** approximately 2 MB binary.
 - **Native:** written in Rust, with no graphical toolkit dependencies.
 - **System tray:** quick access to your profiles.
