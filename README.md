@@ -40,7 +40,7 @@ Requirements:
 Clone the repository and run the installer:
 
 ```bash
-git clone <URL-del-repositorio>
+git clone https://github.com/Brech899/Ryzenprof.git
 cd ryzenprof
 ./install.sh
 ```
