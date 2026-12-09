@@ -211,7 +211,7 @@ Add the following to your Sway configuration:
 
 ```ini
 # Start RyzenProf tray
-exec ryzenprof tray
+exec sleep 3 && ~/.local/bin/ryzenprof tray
 
 # Profile shortcuts
 bindsym $mod+F1 exec ryzenprof apply Silencioso
