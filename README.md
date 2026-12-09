@@ -43,7 +43,7 @@ Clone the repository and run the installer:
 
 ```bash
 git clone https://github.com/Brech899/Ryzenprof.git
-cd ryzenprof
+cd Ryzenprof
 ./install.sh
 ```
 
